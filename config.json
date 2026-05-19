@@ -1,0 +1,36 @@
+{
+  "panelChannelId": "1442273176519311467",
+  "ticketCategoryId": "1442273176519311467",
+  "logChannelId": "ID_SALON_LOGS",
+  "supportRoleId": "ID_ROLE_STAFF",
+  "embedColor": "#2f80ed",
+  "serverName": "Ton Serveur RP",
+  "panelTitle": "🎫 Centre d'assistance",
+  "panelDescription": "Sélectionne une catégorie ci-dessous pour ouvrir un ticket. Le staff te répondra dès que possible.",
+  "categories": [
+    {
+      "label": "Support général",
+      "value": "support",
+      "emoji": "📩",
+      "description": "Question, aide ou problème général"
+    },
+    {
+      "label": "Boutique / VIP",
+      "value": "boutique",
+      "emoji": "💎",
+      "description": "Achat, VIP, coins ou boutique"
+    },
+    {
+      "label": "Plainte joueur",
+      "value": "plainte",
+      "emoji": "⚠️",
+      "description": "Signaler un joueur ou une scène"
+    },
+    {
+      "label": "Candidature",
+      "value": "candidature",
+      "emoji": "📋",
+      "description": "Demande de recrutement ou dossier"
+    }
+  ]
+}
